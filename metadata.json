@@ -1,0 +1,5 @@
+{
+  "name": "Psicología Dashboard",
+  "description": "Dashboard de Gestión Clínica de Alto Nivel con cumplimiento NOM-024-SSA3-2012 y COFEPRIS.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"]
+}

@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Geist:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Geist", "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  /* Paleta de la Imagen */
+  --color-app-bg: #F0F2F9;
+  --color-nav-bg: #581C87;
+  --color-nav-active: #9333EA;
+  --color-card-bg: #FFFFFF;
+  --color-text-main: #1E1B4B;
+  --color-accent-pink: #D946EF;
+  --color-accent-purple: #7C3AED;
+  --color-gold: #D4AF37;
+  --color-clinical-bg: #FDFDFB;
+  --color-clinical-ink: #1A1A1A;
+  --color-clinical-muted: #6B7280;
+}
+
+@layer base {
+  body {
+    @apply bg-app-bg text-text-main font-sans antialiased overflow-hidden;
+  }
+}
+
+.glass-widget {
+  @apply bg-white/90 backdrop-blur-sm border border-white/40 shadow-sm rounded-[2.5rem];
+}
+
+.gradient-card {
+  @apply bg-gradient-to-r from-[#9333EA] to-[#DB2777] text-white rounded-[2rem];
+}
+
+.bottom-nav-container {
+  @apply fixed bottom-6 left-1/2 -translate-x-1/2 w-[95%] max-w-4xl h-20 bg-nav-bg rounded-[2.5rem] shadow-2xl flex items-center justify-around px-6 z-50;
+}
+
+.gold-accent {
+  @apply border-l-2 border-gold pl-4;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
